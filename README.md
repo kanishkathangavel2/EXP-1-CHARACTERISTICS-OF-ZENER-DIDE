@@ -46,7 +46,8 @@ Reverse Resistance:
 RR = [(5.12 − 5.11) / (1.87 − 1.37)] × 10³ = 20 Ω
 
 OUTPUT WAVEFORM:
-<img width="1108" height="272" alt="WhatsApp Image 2026-11-26 at 9 51 22 AM" src="https://github.com/user-attachments/assets/3d962569-2891-49f5-92f9-94633414222f" />
+<img width="1108" height="321" alt="image" src="https://github.com/user-attachments/assets/66447d48-19c9-453a-91ca-52568e5cf15c" />
+
 
 
 Result
